@@ -143,6 +143,26 @@ STREAM_URL_HERE
 #EXTINF:-1 tvg-id="" group-title="12 Malta Extra",TVM Sport+
 STREAM_URL_HERE
 
+# ===== 18 UK ENTERTAINMENT =====
+
+#EXTINF:-1 tvg-id="Challenge.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7e/Challenge_TV_logo.png" group-title="18 UK Entertainment",Challenge
+http://92.114.85.80:8000/play/a03s
+
+#EXTINF:-1 tvg-id="Legend.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4d/Legend_TV_logo.png" group-title="18 UK Entertainment",LEGEND
+http://45.153.35.210:8000/play/UK_legend_sd/index.m3u8
+
+#EXTINF:-1 tvg-id="GreatAction.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5e/Great%21_Action_logo.png" group-title="18 UK Entertainment",GREAT! Action
+http://45.153.35.210:8000/play/UK_great_tv_action_sd/index.m3u8
+
+#EXTINF:-1 tvg-id="5Select.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0c/5Select_logo.png" group-title="18 UK Entertainment",5Select
+http://45.153.35.210:8000/play/UK_5_select_sd/index.m3u8
+
+#EXTINF:-1 tvg-id="4seven.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8e/4seven_logo.png" group-title="18 UK Entertainment",4seven
+http://176.65.146.170:8013/play/a06p/index.m3u8
+
+#EXTINF:-1 tvg-id="Blaze.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7e/Blaze_TV_logo.png" group-title="18 UK Entertainment",Blaze
+https://live.blaze.tv/live7/blaze/bitrate1.isml/live.m3u8
+
 # ===== 12 US COMEDY =====
 #EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us@US" group-title="12 US Comedy",Comedy Central Pluto TV
 https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
