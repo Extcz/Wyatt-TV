@@ -1,188 +1,56 @@
 
-#EXTM3U
-#EXTINF:-1 tvg-id="AfghanistanInternational.uk@SD" tvg-name="Afghanistan International" tvg-country="UK" tvg-language="Pashto;Arabic;English" group-title="News",Afghanistan International
-https://hls.afintl.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AnandTV.uk@SD" tvg-name="Anand TV" tvg-country="UK" tvg-language="Malayalam" group-title="General",Anand TV
-https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8
-#EXTINF:-1 tvg-id="CelebTVUK.uk@HD" tvg-name="Celeb TV UK" tvg-country="UK" tvg-language="English" group-title="Music",Celeb TV UK
-https://tv.phil.rocks/live/stream.m3u8
-#EXTINF:-1 tvg-id="DunyaNewsUK.uk@SD" tvg-name="Dunya News UK" tvg-country="UK" tvg-language="Urdu;English" group-title="News",Dunya News UK
-https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
-#EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" tvg-name="iHypnosis TV" tvg-country="UK" tvg-language="English;Czech" group-title="Lifestyle",iHypnosis TV
-https://tv.ihypnosis.org.uk/live/index.m3u8
-#EXTINF:-1 tvg-id="IraneFardaTV.uk@SD" tvg-name="IraneFarda TV" tvg-country="UK" tvg-language="Persian" group-title="News",IraneFarda TV
-https://iranefardalive.com/stream/live.m3u8
-#EXTINF:-1 tvg-id="AfrobeatTVEntertainment.uk@SD" tvg-name="Afrobeat TV Entertainment" tvg-country="UK" tvg-language="English" group-title="Music",Afrobeat TV Entertainment
-https://stream.ecable.tv/afrobeats/index.m3u8
-#EXTINF:-1 tvg-id="AkaalChannel.uk@SD" tvg-name="Akaal Channel" tvg-country="UK" tvg-language="Punjabi;English" group-title="Culture",Akaal Channel
-https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
-#EXTINF:-1 tvg-id="AlHiwarTV.uk@SD" tvg-name="Al Hiwar TV" tvg-country="UK" tvg-language="Arabic" group-title="Education",Al Hiwar TV
-https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AMCEurope.uk@Poland" tvg-name="AMC Europe (Poland)" tvg-country="UK" tvg-language="Polish" group-title="Movies",AMC Europe (Poland)
-http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
-#EXTINF:-1 tvg-id="AMCEurope.uk@Spain" tvg-name="AMC Europe (Spain)" tvg-country="UK" tvg-language="Spanish" group-title="Movies",AMC Europe (Spain)
-http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@SD" tvg-name="Animal Planet Europe" tvg-country="UK" tvg-language="English" group-title="Documentary",Animal Planet Europe
-http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
-#EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-name="BabyTV (Latin America)" tvg-country="UK" tvg-language="Spanish" group-title="Kids",BabyTV (Latin America)
-https://cdnbarinas.tvzamora.com/babytv/index.m3u8
-#EXTINF:-1 tvg-id="BabyTV.uk@MENA" tvg-name="BabyTV (MENA)" tvg-country="UK" tvg-language="English;Arabic" group-title="Kids",BabyTV (MENA)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
-#EXTINF:-1 tvg-id="BBCArabic.uk@SD" tvg-name="BBC Arabic" tvg-country="UK" tvg-language="Arabic" group-title="News",BBC Arabic
-https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
-#EXTINF:-1 tvg-id="BBCDrama.uk@Spain" tvg-name="BBC Drama" tvg-country="UK" tvg-language="Spanish" group-title="Series",BBC Drama
-https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.uk@MiddleEast" tvg-name="BBC Earth (Middle East)" tvg-country="UK" tvg-language="English" group-title="Documentary",BBC Earth (Middle East)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" tvg-country="UK" tvg-language="English" group-title="News",BBC News
-https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk@Africa" tvg-name="BBC News (Africa)" tvg-country="UK" tvg-language="English" group-title="News",BBC News (Africa)
-https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd
-#EXTINF:-1 tvg-id="BBCNews.uk@SouthAsia" tvg-name="BBC News (South Asia)" tvg-country="UK" tvg-language="English" group-title="News",BBC News (South Asia)
-https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
-#EXTINF:-1 tvg-id="BBCNews.uk@UKHD" tvg-name="BBC News (UK HD)" tvg-country="UK" tvg-language="English" group-title="News",BBC News (UK HD)
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCNewsPashto.uk@HD" tvg-name="BBC News Pashto" tvg-country="UK" tvg-language="Pashto;Turkmen" group-title="General",BBC News Pashto
-https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/t=3840/v=pv14/b=5070016/main.m3u8
-#EXTINF:-1 tvg-id="BBCOne.uk@London" tvg-name="BBC One" tvg-country="UK" tvg-language="English" group-title="General",BBC One
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCPersian.uk@SD" tvg-name="BBC Persian" tvg-country="UK" tvg-language="Persian" group-title="News",BBC Persian
-https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/mobile_wifi_main_hd_abr_v2.m3u8
-#EXTINF:-1 tvg-id="BBCTwo.uk@HD" tvg-name="BBC Two" tvg-country="UK" tvg-language="English" group-title="General",BBC Two
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BritAsiaTV.uk@HD" tvg-name="Brit Asia TV" tvg-country="UK" tvg-language="English" group-title="General",Brit Asia TV
-https://hls.autopo.st/hls/britasiatv/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-name="Cartoon Network MENA" tvg-country="UK" tvg-language="English" group-title="Kids",Cartoon Network MENA
-http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-name="Cartoonito MENA" tvg-country="UK" tvg-language="English;Arabic;Greek" group-title="Kids",Cartoonito MENA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
-#EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-name="Channel 4" tvg-country="UK" tvg-language="English" group-title="General",Channel 4
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ChannelS.uk@SD" tvg-name="Channel S" tvg-country="UK" tvg-language="Bengali;English" group-title="Culture",Channel S
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CNBCEurope.uk@SD" tvg-name="CNBC Europe" tvg-country="UK" tvg-language="English" group-title="Business",CNBC Europe
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="DerTV.uk@SD" tvg-name="Der TV" tvg-country="UK" tvg-language="English" group-title="General",Der TV
-https://stream.berosat.live/hls/der-tv/der-tv.m3u8
-#EXTINF:-1 tvg-id="ENTChannel.uk@HD" tvg-name="ENT Channel" tvg-country="UK" tvg-language="Spanish" group-title="Entertainment",ENT Channel
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="ENTFamily.uk@HD" tvg-name="ENT Family" tvg-country="UK" tvg-language="Spanish" group-title="Entertainment",ENT Family
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="FaithUK.uk@SD" tvg-name="Faith UK" tvg-country="UK" tvg-language="English" group-title="Culture",Faith UK
-https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="FaithWorldTV.uk@SD" tvg-name="Faith World TV" tvg-country="UK" tvg-language="English" group-title="Culture",Faith World TV
-https://faithworldtv.abs.tv/1826926230/index.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@Italy" tvg-name="FIFA+ (Italy)" tvg-country="UK" tvg-language="Italian" group-title="Sports",FIFA+ (Italy)
-https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@Portuguese" tvg-name="FIFA+ (Portuguese)" tvg-country="UK" tvg-language="Portuguese" group-title="Sports",FIFA+ (Portuguese)
-https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@UnitedStates" tvg-name="FIFA+ (United States)" tvg-country="UK" tvg-language="English" group-title="Sports",FIFA+ (United States)
-https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="GBNews.uk@SD" tvg-name="GB News" tvg-country="UK" tvg-language="English" group-title="News",GB News
-https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="GODTV.uk@SD" tvg-name="GOD TV" tvg-country="UK" tvg-language="English" group-title="Culture",GOD TV
-https://cdn.pishow.tv/ott/live/1391/master.m3u8
-#EXTINF:-1 tvg-id="HellenicTV.uk@SD" tvg-name="Hellenic TV" tvg-country="UK" tvg-language="Greek" group-title="General",Hellenic TV
-https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
-#EXTINF:-1 tvg-id="HobbyMaker.uk@SD" tvg-name="Hobby Maker" tvg-country="UK" tvg-language="English" group-title="Lifestyle",Hobby Maker
-https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="HorseCountryTV.uk@SD" tvg-name="Horse & Country TV" tvg-country="UK" tvg-language="English" group-title="Lifestyle",Horse & Country TV
-https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
-#EXTINF:-1 tvg-id="IBCBakthi.uk@SD" tvg-name="IBC Bakthi" tvg-country="UK" tvg-language="Tamil" group-title="Culture",IBC Bakthi
-https://ibc.massstream.net/IBC2/index.m3u8
-#EXTINF:-1 tvg-id="IBCTamil.uk@SD" tvg-name="IBC Tamil" tvg-country="UK" tvg-language="Tamil" group-title="General",IBC Tamil
-https://ibc.massstream.net/IBC/index.m3u8
-#EXTINF:-1 tvg-id="IranInternational.uk@SD" tvg-name="Iran International" tvg-country="UK" tvg-language="Persian" group-title="News",Iran International
-https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
-#EXTINF:-1 tvg-id="KalemehTV.uk@HD" tvg-name="Kalemeh TV" tvg-country="UK" tvg-language="Persian" group-title="Culture",Kalemeh TV
-https://klmhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="KanalJadid.uk@SD" tvg-name="Kanal Jadid" tvg-country="UK" tvg-language="Persian" group-title="General",Kanal Jadid
-https://kjhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="KanshiTV.uk@SD" tvg-name="Kanshi TV" tvg-country="UK" tvg-language="Hindi" group-title="Culture",Kanshi TV
-https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
-#EXTINF:-1 tvg-id="LatestTV.uk@SD" tvg-name="Latest TV" tvg-country="UK" tvg-language="English" group-title="General",Latest TV
-https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
-#EXTINF:-1 tvg-id="LuaLuaTV.uk@SD" tvg-name="LuaLua TV" tvg-country="UK" tvg-language="Arabic" group-title="News",LuaLua TV
-http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
-#EXTINF:-1 tvg-id="MiracleTV.uk@SD" tvg-name="Miracle TV" tvg-country="UK" tvg-language="English" group-title="Culture",Miracle TV
-https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-name="Moonbug Kids" tvg-country="UK" tvg-language="English" group-title="Kids",Moonbug Kids
-https://moonbug-rokuus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanLiveAction.uk@SD" tvg-name="Mr Bean Live Action" tvg-country="UK" tvg-language="English" group-title="Entertainment",Mr Bean Live Action
-https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk@SD" tvg-name="National Geographic Middle East" tvg-country="UK" tvg-language="English;Arabic" group-title="Documentary",National Geographic Middle East
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk@SD" tvg-name="National Geographic Wild Middle East" tvg-country="UK" tvg-language="English" group-title="Documentary",National Geographic Wild Middle East
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
-#EXTINF:-1 tvg-id="NewMediaTV.uk@SD" tvg-name="New Media TV" tvg-country="UK" tvg-language="English" group-title="Culture",New Media TV
-https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="NoorTV.uk@SD" tvg-name="Noor TV" tvg-country="UK" tvg-language="Urdu;English" group-title="Culture",Noor TV
-https://sscsott.com/srt/noortvuk/index.m3u8
-#EXTINF:-1 tvg-id="Now70s.uk@SD" tvg-name="Now 70s" tvg-country="UK" tvg-language="English" group-title="Music",Now 70s
-https://lightningnow70-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Now70s.uk@Poland" tvg-name="Now 70s" tvg-country="UK" tvg-language="English" group-title="Music",Now 70s
-https://lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8
-#EXTINF:-1 tvg-id="Now80s.uk@SD" tvg-name="Now 80s" tvg-country="UK" tvg-language="English" group-title="Music",Now 80s
-https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="Now80s.uk@Poland" tvg-name="Now 80s" tvg-country="UK" tvg-language="English" group-title="Music",Now 80s
-https://lightning-now80s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now80s-rakuten/CDN/playlist.m3u8
-#EXTINF:-1 tvg-id="NOWRock.uk@Poland" tvg-name="NOW Rock" tvg-country="UK" tvg-language="English" group-title="Music",NOW Rock
-https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8
-#EXTINF:-1 tvg-id="NOWRock.uk@SD" tvg-name="NOW Rock" tvg-country="UK" tvg-language="English" group-title="Music",NOW Rock
-https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="PanjabTV.uk@SD" tvg-name="Panjab TV" tvg-country="UK" tvg-language="English" group-title="Culture",Panjab TV
-https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8
-#EXTINF:-1 tvg-id="Pop.uk@SD" tvg-name="Pop" tvg-country="UK" tvg-language="English" group-title="General",Pop
-https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="QVC.uk@SD" tvg-name="QVC" tvg-country="UK" tvg-language="English" group-title="Lifestyle",QVC
-https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
-#EXTINF:-1 tvg-id="QVCBeauty.uk@SD" tvg-name="QVC Beauty" tvg-country="UK" tvg-language="English" group-title="Lifestyle",QVC Beauty
-https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8
-#EXTINF:-1 tvg-id="QVCExtra.uk@SD" tvg-name="QVC Extra" tvg-country="UK" tvg-language="English" group-title="Lifestyle",QVC Extra
-https://qvcuk-live.akamaized.net/hls/live/2097112/qex/master.m3u8
-#EXTINF:-1 tvg-id="QVCStyle.uk@SD" tvg-name="QVC Style" tvg-country="UK" tvg-language="English" group-title="Lifestyle",QVC Style
-https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8
-#EXTINF:-1 tvg-id="RealWild.uk@SD" tvg-name="Real Wild" tvg-country="UK" tvg-language="English" group-title="General",Real Wild
-https://lds-realwild-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RevelationTV.uk@SD" tvg-name="Revelation TV" tvg-country="UK" tvg-language="English" group-title="Culture",Revelation TV
-https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
-#EXTINF:-1 tvg-id="SangatTV.uk@SD" tvg-name="Sangat TV" tvg-country="UK" tvg-language="English" group-title="General",Sangat TV
-https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
-#EXTINF:-1 tvg-id="SetarehTV.uk@HD" tvg-name="Setareh TV" tvg-country="UK" tvg-language="Persian" group-title="General",Setareh TV
-https://setarehhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk@SD" tvg-name="Space Live powered by sen" tvg-country="UK" tvg-language="English" group-title="Lifestyle",Space Live powered by sen
-https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="Teletubbies.uk@SD" tvg-name="Teletubbies" tvg-country="UK" tvg-language="English" group-title="Kids",Teletubbies
-https://dy9gbyiaxw0rb.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="TJC.uk@SD" tvg-name="TJC" tvg-country="UK" tvg-language="English" group-title="Lifestyle",TJC
-https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8
-#EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="Top Gear" tvg-country="UK" tvg-language="English" group-title="Entertainment",Top Gear
-https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="Totalmusic.uk@HD" tvg-name="Totalmusic" tvg-country="UK" tvg-language="Spanish" group-title="Music",Totalmusic
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="Totalmusic2000s.uk@HD" tvg-name="Totalmusic 2000s" tvg-country="UK" tvg-language="Spanish" group-title="Music",Totalmusic 2000s
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="Totalmusic80s.uk@HD" tvg-name="Totalmusic 80s" tvg-country="UK" tvg-language="Spanish" group-title="Music",Totalmusic 80s
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="TotalmusicConcerts.uk@HD" tvg-name="Totalmusic Concerts" tvg-country="UK" tvg-language="Spanish" group-title="Music",Totalmusic Concerts
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="TotalmusicDance.uk@HD" tvg-name="Totalmusic Dance" tvg-country="UK" tvg-language="Spanish" group-title="Music",Totalmusic Dance
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="TravelChannelEMEA.uk@SD" tvg-name="Travel Channel EMEA" tvg-country="UK" tvg-language="English" group-title="Lifestyle",Travel Channel EMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
-#EXTINF:-1 tvg-id="One.mt@SD" tvg-name="One" tvg-country="MT" tvg-language="Maltese" group-title="General",One
-https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/uk.xml,https://iptv-org.github.io/epg/guides/mt.xml"
 
-# ===== MALTA 🇲🇹 =====
-#EXTINF:-1 tvg-id="TVM.mt" tvg-name="TVM" group-title="🇲🇹 Malta",TVM
-http://80.79.6.221:25461/smash/public/19
-#EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" group-title="🇲🇹 Malta",TVMnews+
-http://80.79.6.221:25461/smash/public/20
-#EXTINF:-1 tvg-id="NET.mt" tvg-name="NET TV" group-title="🇲🇹 Malta",NET TV
-http://80.79.6.221:25461/smash/public/22
-#EXTINF:-1 tvg-id="ParliamentofMalta.mt" tvg-name="Parliament TV" group-title="🇲🇹 Malta",Parliament TV
-http://80.79.6.221:25461/smash/public/23
-#EXTINF:-1 tvg-id="One.mt" tvg-name="ONE TV" group-title="🇲🇹 Malta",ONE TV
+# General channels
+#EXTINF:-1 tvg-id="BBCOne.uk@London" group-title="01 General",BBC One
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="One.mt@SD" group-title="01 General",ONE Malta
 https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
-#EXTINF:-1 tvg-id="SmashTV.mt" tvg-name="Smash TV" group-title="🇲🇹 Malta",Smash TV
+#EXTINF:-1 tvg-id="BBCTwo.uk@HD" group-title="01 General",BBC Two
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ITV1.uk@London" group-title="01 General",ITV1
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+#EXTINF:-1 tvg-id="MedTV.mt@SD" group-title="01 General",Med.TV
+https://med-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-medtv-1-restreaming/bitok/eyJzdGlkIjoiMGUzYjU2OWQtYTY3NC00ZDQxLThmZmMtNjA2NWU5YzMwNTViIiwibWt0IjoiaXQiLCJjaCI6IjUiLCJwdGYiOjV9/hls/main.m3u8
+#EXTINF:-1 tvg-id="ITV2.uk@SD" group-title="01 General",ITV2
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+#EXTINF:-1 tvg-id="SmashTV.mt@SD" group-title="01 General",Smash TV
 https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8
+#EXTINF:-1 tvg-id="ITV3.uk@SD" group-title="01 General",ITV3
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+#EXTINF:-1 tvg-id="Channel4.uk@UK" group-title="01 General",Channel 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="ITV4.uk@SD" group-title="01 General",ITV4
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
+#EXTINF:-1 tvg-id="BBCFour.uk@UK" group-title="01 General",BBC Four
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+
+# News
+#EXTINF:-1 tvg-id="BBCNews.uk@UKHD" group-title="02 News",BBC News UK
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="GBNews.uk@SD" group-title="02 News",GB News
+https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
+#EXTINF:-1 tvg-id="TalkTV.uk@SD" group-title="02 News",TalkTV
+https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
+
+# Entertainment
+#EXTINF:-1 tvg-id="QVC.uk@SD" group-title="03 Entertainment",QVC UK
+https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
+
+# Kids
+#EXTINF:-1 tvg-id="CartoonNetwork.uk@SD" group-title="04 Kids",Cartoon Network
+http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.uk@SD" group-title="04 Kids",Cartoonito
+http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
+#EXTINF:-1 tvg-id="Boomerang.uk@SD" group-title="04 Kids",Boomerang
+http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.uk@SD" group-title="04 Kids",Nickelodeon
+http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="CBBC.uk@HD" group-title="04 Kids",CBBC
+https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-id="CBeebies.uk@HD" group-title="04 Kids",CBeebies
+https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd
+
+# Entertainment
+#EXTINF:-1 tvg-id="ComedyCentral.uk@SD" group-title="05 Entertainment",Comedy Central
+http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
