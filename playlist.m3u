@@ -32,8 +32,8 @@ http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 # ===== CHANNEL 4 =====
 #EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="03 Channel 4",Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="E4.uk@UK" tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="03 Channel 4",E4
-http://176.65.146.105:8011/play/E4HD/index.m3u8
+#EXTINF:-1 tvg-id="E4.uk" tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="03 Channel 4",E4
+https://lb.iptvnetwork.net/ls28/10113/playlist.m3u8
 #EXTINF:-1 tvg-id="E4Extra.uk@UK" tvg-logo="https://i.imgur.com/vA2j0YP.png" group-title="03 Channel 4",E4 Extra
 http://45.153.35.210:8000/play/UK_e4_extra_sd/index.m3u8
 #EXTINF:-1 tvg-id="More4.uk@UK" tvg-logo="https://i.imgur.com/cx5YcAU.png" group-title="03 Channel 4",More4
