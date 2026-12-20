@@ -143,7 +143,7 @@ STREAM_URL_HERE
 #EXTINF:-1 tvg-id="" group-title="12 Malta Extra",TVM Sport+
 STREAM_URL_HERE
 
-# ===== US COMEDY =====
+# ===== 12 US COMEDY =====
 #EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us@US" group-title="12 US Comedy",Comedy Central Pluto TV
 https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
 #EXTINF:-1 tvg-id="CheersPlusFrasier.us@SD" group-title="12 US Comedy",Cheers + Frasier
@@ -166,3 +166,57 @@ https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8
 https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
 #EXTINF:-1 tvg-id="PlutoTVComedy.us@US" group-title="13 US Comedy",Pluto TV Comedy
 https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8
+
+# ===== 13 US ENTERTAINMENT =====
+#EXTINF:-1 tvg-id="99951236" tvg-logo="https://image.xumo.com/v1/channels/channel/99951236/168x168.png?type=color_onBlack" group-title="13 US Entertainment",SNL Vault
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951236/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951236&ads.xumo_streamId=99951236&ads.channelId=99951236&ads.asnw=169843&ads.afid=380737434&ads.sfid=19208104&ads.csid=xumo_web_NBCUSNLVault_ssai_cro
+#EXTINF:-1 tvg-id="FailArmy.us@US" group-title="13 US Entertainment",FailArmy
+https://jmp2.uk/plu-554158e864526b29254ff105.m3u8
+
+# ===== 14 MOTORS =====
+#EXTINF:-1 tvg-id="TopGear.uk@SD" group-title="14 Motors",Top Gear
+https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
+
+# ===== 15 DOCUMENTARIES & MOVIES =====
+#EXTINF:-1 tvg-id="MovieSphere.us@US" group-title="15 Documentaries & Movies",MovieSphere
+https://jmp2.uk/plu-645e7828e1979c00087b75b4.m3u8
+#EXTINF:-1 tvg-id="99951358" tvg-logo="https://image.xumo.com/v1/channels/channel/99951358/168x168.png?type=color_onBlack" group-title="15 Documentaries & Movies",Curiosity Now
+https://dbrb49pjoymg4.cloudfront.net/10001/99951358/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951358&ads.xumo_streamId=99951358&ads.channelId=99951358&ads.channelName=CuriosityIncCuriosityNow&ads.caid=CuriosityIncCuriosityNow&ads.csid=xumo_web_CuriosityIncCuriosityNow_ssai
+
+# ===== 16 IRELAND =====
+#EXTINF:-1 tvg-id="TG4.ie@SD" group-title="16 Ireland",TG4
+https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNv dmUiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjE1NTU5NjYxMjIwMDEiXSwianRpIjoiNjM4NDE5NjIxMzExMiJ9.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
+#EXTINF:-1 tvg-id="OireachtasTV.ie@SD" group-title="16 Ireland",Oireachtas TV
+https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie@SD" group-title="16 Ireland",Oireachtas TV Dáil Éireann
+https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie@SD" group-title="16 Ireland",Oireachtas TV Seanad Éireann
+https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie@SD" group-title="16 Ireland",Oireachtas Committee Room 1
+https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie@SD" group-title="16 Ireland",Oireachtas Committee Room 2
+https://d33zah5htxvoxb.cloudfront.net/el/live/cr2/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie@SD" group-title="16 Ireland",Oireachtas Committee Room 3
+https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie@SD" group-title="16 Ireland",Oireachtas Committee Room 4
+https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8
+
+# ===== 17 EXTRA ENTERTAINMENT =====
+
+#EXTINF:-1 tvg-id="99951207" tvg-logo="https://image.xumo.com/v1/channels/channel/99951207/168x168.png?type=color_onBlack" group-title="17 Extra Entertainment",Fifth Gear
+https://live-content.xumo.com/3867/content/XM0UYWAIYBVSDN/24445414/master.m3u8
+
+#EXTINF:-1 tvg-id="99991291" tvg-logo="https://image.xumo.com/v1/channels/channel/99991291/168x168.png?type=color_onBlack" group-title="17 Extra Entertainment",PowerNation
+https://live-content.xumo.com/224/content/XM0ITNE7N54ULL/27270768/master.m3u8
+
+#EXTINF:-1 tvg-id="99991367" tvg-logo="https://image.xumo.com/v1/channels/channel/99991367/168x168.png?type=color_onBlack" group-title="17 Extra Entertainment",Forensic Files
+https://live-content.xumo.com/260/content/XM0KT0YNJ51BP5/27548560/master.m3u8
+
+#EXTINF:-1 tvg-id="99951133" tvg-logo="https://image.xumo.com/v1/channels/channel/99951133/168x168.png?type=color_onBlack" group-title="17 Extra Entertainment",Baywatch
+https://dbrb49pjoymg4.cloudfront.net/10001/99951133/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951133&ads.xumo_streamId=99951133&ads.channelId=99951133&ads.channelName=FreemantleBaywatch&ads.caid=FreemantleBaywatch&ads.csid=xumo_web_FreemantleBaywatch_ssai
+
+#EXTINF:-1 tvg-id="99991157" tvg-logo="https://image.xumo.com/v1/channels/channel/99991157/168x168.png?type=color_onBlack" group-title="17 Extra Entertainment",Johnny Carson TV
+https://live-content.xumo.com/197/content/XM0HNPTTY37RGS/28962203/master.m3u8
+
+#EXTINF:-1 tvg-id="99951438" tvg-logo="https://image.xumo.com/v1/channels/channel/99951438/168x168.png?type=color_onBlack" group-title="14 Motors",Discovery Turbo TV
+https://dtqutq7lmcchv.cloudfront.net/10001/99951438/hls/playlist.m3u8?ads.xumo_channelId=99951438&ads.caid=WBDMotorTrendFASTTV&ads.csid=xumo_web_WBDMotorTrendFASTTV_ssai
