@@ -6,13 +6,13 @@
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCTwo.uk@HD" group-title="01 BBC",BBC Two
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCThree.uk@SD" group-title="BBC",BBC Three HD
+#EXTINF:-1 tvg-id="BBCThree.uk@SD" group-title="01 BBC",BBC Three HD
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/mobile_wifi_main_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk@UK" group-title="01 BBC",BBC Four
 https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCAlba.uk@SD" group-title="01 BBC",BBC Alba
 https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd
-#EXTINF:-1 tvg-id="BBCNews.uk@UKHD" group-title="01 BBC",BBC News UK
+#EXTINF:-1 tvg-id="BBCNews.uk@UKHD" group-title="01 BBC",BBC News
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CBBC.uk@HD" group-title="01 BBC",CBBC
 https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd
@@ -29,11 +29,19 @@ http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 #EXTINF:-1 tvg-id="ITV4.uk@SD" group-title="02 ITV",ITV4
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 
-# ===== Channel 4 =====
+# ===== CHANNEL 4 =====
 #EXTINF:-1 tvg-id="Channel4.uk@UK" group-title="03 Channel 4",Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="E4.uk@UK" group-title="03 Channel 4",E4
+http://176.65.146.105:8011/play/E4HD/index.m3u8
+#EXTINF:-1 tvg-id="E4Extra.uk@UK" group-title="03 Channel 4",E4 Extra
+http://45.153.35.210:8000/play/UK_e4_extra_sd/index.m3u8
+#EXTINF:-1 tvg-id="More4.uk@UK" group-title="03 Channel 4",More4
+http://45.153.35.210:8000/play/UK_more_4_sd/index.m3u8
+#EXTINF:-1 tvg-id="Film4.uk@UK" group-title="03 Channel 4",Film4
+http://176.65.146.105:8011/play/FILM4SD/index.m3u8
 
-# ===== News =====
+# ===== NEWS =====
 #EXTINF:-1 tvg-id="GBNews.uk@SD" group-title="04 News",GB News
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 #EXTINF:-1 tvg-id="TalkTV.uk@SD" group-title="04 News",TalkTV
@@ -45,11 +53,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.
 #EXTINF:-1 tvg-id="IranInternational.uk@SD" group-title="04 News",Iran International
 https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
 
-# ===== Movies & Factual =====
-#EXTINF:-1 tvg-id="GREATmovies.uk@UK" group-title="05 Movies",GREAT! movies
+# ===== MOVIES =====
+#EXTINF:-1 tvg-id="GREATmovies.uk@UK" group-title="05 Movies",GREAT! Movies
 https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
-#EXTINF:-1 tvg-id="GREATromance.uk@UK" group-title="05 Movies",GREAT! romance
+#EXTINF:-1 tvg-id="GREATromance.uk@UK" group-title="05 Movies",GREAT! Romance
 https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
+
+# ===== FACTUAL =====
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD" group-title="06 Factual",Animal Planet
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" group-title="06 Factual",Discovery Channel
@@ -57,7 +67,7 @@ http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.uk@UK" group-title="06 Factual",DMAX
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 
-# ===== Kids =====
+# ===== KIDS =====
 #EXTINF:-1 tvg-id="CartoonNetwork.uk@SD" group-title="07 Kids",Cartoon Network
 http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.uk@SD" group-title="07 Kids",Cartoonito
@@ -71,7 +81,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01753-narrativeentert-popkids-lggb/
 #EXTINF:-1 tvg-id="TinyPop.uk@SD" group-title="07 Kids",Tiny Pop
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 
-# ===== Music =====
+# ===== MUSIC =====
 #EXTINF:-1 tvg-id="Now80s.uk@SD" group-title="08 Music",Now 80s
 https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
 #EXTINF:-1 tvg-id="MTV.uk@SD" group-title="08 Music",MTV Music
@@ -79,13 +89,13 @@ http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:-1 tvg-id="Totalmusic.uk@HD" group-title="08 Music",Totalmusic
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 
-# ===== Sport =====
+# ===== SPORT =====
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English" group-title="09 Sport",FIFA+
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="EurovisionSport.uk@Europe" group-title="09 Sport",Eurovision Sport
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 
-# ===== Shopping =====
+# ===== SHOPPING =====
 #EXTINF:-1 tvg-id="QVC.uk@SD" group-title="10 Shopping",QVC UK
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 #EXTINF:-1 tvg-id="QVCBeauty.uk@SD" group-title="10 Shopping",QVC Beauty
@@ -95,7 +105,7 @@ https://qvcuk-live.akamaized.net/hls/live/2097112/qex/master.m3u8
 #EXTINF:-1 tvg-id="TJC.uk@SD" group-title="10 Shopping",TJC
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
 
-# ===== Malta =====
+# ===== MALTA =====
 #EXTINF:-1 tvg-id="One.mt@SD" group-title="11 Malta",ONE Malta
 https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
 #EXTINF:-1 tvg-id="MedTV.mt@SD" group-title="11 Malta",Med.TV
