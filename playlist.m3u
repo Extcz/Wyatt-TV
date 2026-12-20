@@ -1,3 +1,4 @@
+
 #EXTM3U x-tvg-url="https://free-epg.de/api/epg"
 
 # ===== BBC =====
@@ -65,6 +66,12 @@ http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="06 Factual",DMAX
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+#EXTINF:-1 tvg-id="QuestUK.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Quest_TV_logo.svg/512px-Quest_TV_logo.svg.png" group-title="06 Factual",Quest
+https://viamotionhsi.netplus.ch/live/eds/quest/browser-HLS8/quest.m3u8
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Travel_Channel_logo.svg/512px-Travel_Channel_logo.svg.png" group-title="06 Factual",Travel Channel
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="06 Factual",National Geographic Wild
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 
 # ===== KIDS =====
 #EXTINF:-1 tvg-id="CartoonNetwork.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="07 Kids",Cartoon Network
