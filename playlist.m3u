@@ -118,3 +118,51 @@ https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
 https://med-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-medtv-1-restreaming/bitok/eyJzdGlkIjoiMGUzYjU2OWQtYTY3NC00ZDQxLThmZmMtNjA2NWU5YzMwNTViIiwibWt0IjoiaXQiLCJjaCI6IjUiLCJwdGYiOjV9/hls/main.m3u8
 #EXTINF:-1 tvg-id="SmashTV.mt@SD" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="11 Malta",Smash TV
 https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Smash Explore
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Smash Food
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Smash Talk
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Smash 7News
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Smash Music
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Smash Country
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Smash House of Rock
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Parliament TV
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",UTV
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",Xejk TV
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",F Living
+STREAM_URL_HERE
+#EXTINF:-1 tvg-id="" group-title="12 Malta Extra",TVM Sport+
+STREAM_URL_HERE
+
+# ===== US COMEDY =====
+#EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us@US" group-title="12 US Comedy",Comedy Central Pluto TV
+https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
+#EXTINF:-1 tvg-id="CheersPlusFrasier.us@SD" group-title="12 US Comedy",Cheers + Frasier
+https://jmp2.uk/plu-66ba495ffe11e5000881f049.m3u8
+#EXTINF:-1 tvg-id="" group-title="12 US Comedy",Hit Sitcoms
+https://jmp2.uk/plu-66e0b4a3f0f17500085cc268.m3u8
+#EXTINF:-1 tvg-id="SitcomLegends.us@SD" group-title="12 US Comedy",Sitcom Legends
+https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
+#EXTINF:-1 tvg-id="HappyDays.us@SD" group-title="12 US Comedy",Happy Days
+https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8
+#EXTINF:-1 tvg-id="TheAddamsFamily.us@SD" group-title="12 US Comedy",The Addams Family
+https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8
+#EXTINF:-1 tvg-id="TheAndyGriffithShow.us@SD" group-title="12 US Comedy",The Andy Griffith Show
+https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8
+#EXTINF:-1 tvg-id="BlackFamilySitcoms.us@SD" group-title="12 US Comedy",Black Family Sitcoms
+https://jmp2.uk/plu-686d61503484d6073283059d.m3u8
+#EXTINF:-1 tvg-id="SketchyAF.us@SD" group-title="12 US Comedy",Sketchy AF
+https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us@US" group-title="13 US Comedy",Comedy Central Pluto TV
+https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
+#EXTINF:-1 tvg-id="PlutoTVComedy.us@US" group-title="13 US Comedy",Pluto TV Comedy
+https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8
