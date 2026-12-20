@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/uk.xml,https://iptv-org.github.io/epg/guides/mt.xml"
+#EXTM3U x-tvg-url="https://free-epg.de/api/epg".io/epg/guides/mt.xml"
 
 # ===== BBC =====
 #EXTINF:-1 tvg-id="BBCOne.uk@London" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="01 BBC",BBC One
